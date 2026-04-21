@@ -1,0 +1,6 @@
+{
+  "name": "Neon Synth Snake",
+  "description": "Play Snake with a neon synthwave background music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
